@@ -1,0 +1,3 @@
+python Lab1_MolchanovAA.py "ПНИПУ" "Пермь" --domain 59.ru --match-any --limit 10 --output result_pnipu.json
+python Lab1_MolchanovAA.py "ИТАС" --domain 59.ru --limit 10 --output result_itas.json
+python Lab1_MolchanovAA.py "Пастернак" "Пермь" --domain 59.ru --limit 10 --output result_pasternak.json

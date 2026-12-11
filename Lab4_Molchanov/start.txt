@@ -1,0 +1,9 @@
+# установка зависимостей
+pip install -r requirements.txt
+playwright install chromium
+
+# сбор новостей в json (ищем пнипу за последние 7 дней)
+python run_spider.py --spider news --keywords "ПНИПУ,магистратура" --days 7 --output news_pstu.json
+
+# сбор цен на ноутбуки в csv
+python run_spider.py --spider ecommerce --category "ноутбуки" --stores "regard_ru" --output prices.csv

@@ -1,0 +1,8 @@
+# запуск lda с фиксированным числом тем
+python topic_modeling.py --dataset news --method lda --topics 5 --output news_lda
+
+# запуск обоих методов с автоподбором k и сравнением
+python topic_modeling.py --dataset products --method both --topics auto --compare --output prod_compare
+
+# запуск только nmf на новостях
+python topic_modeling.py --dataset news --method nmf --topics 7 --output news_nmf

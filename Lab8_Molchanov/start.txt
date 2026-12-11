@@ -1,0 +1,8 @@
+# тест на фейковых данных со всеми моделями и метриками
+python recsys.py --dataset mock --model all --evaluate
+
+# тест только SVD на реальных данных (нужны ratings.csv и movies.csv в папке)
+python recsys.py --dataset ml --model svd --evaluate --output svd_results
+
+# тест ALS на реальных данных
+python recsys.py --dataset ml --model als --evaluate
